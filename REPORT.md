@@ -5,6 +5,8 @@
 
 Адреса репозиторію: https://github.com/sashakuchiv-cloud/rgr-os-kuchiv
 
+У гілці `main` опубліковано 22 файли; `.env` і приватний ключ відсутні.
+
 Повний оформлений звіт міститься в `REPORT.docx` та `REPORT.pdf`.
 
 ## Підтверджені результати Ubuntu VM
