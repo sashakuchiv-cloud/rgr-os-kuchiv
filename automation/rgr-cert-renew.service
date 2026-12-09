@@ -1,0 +1,8 @@
+[Unit]
+Description=Renew RGR local TLS certificate
+After=docker.service
+Requires=docker.service
+[Service]
+Type=oneshot
+User=rgr
+ExecStart=/home/rgr/wordpress-rgr/automation/renew-cert.sh

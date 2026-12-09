@@ -1,0 +1,7 @@
+[Unit]
+Description=Check RGR local TLS certificate daily
+[Timer]
+OnCalendar=daily
+Persistent=true
+[Install]
+WantedBy=timers.target
